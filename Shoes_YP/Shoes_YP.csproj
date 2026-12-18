@@ -237,5 +237,14 @@
     <Resource Include="Resources\Icon.png" />
     <Resource Include="Resources\picture.png" />
   </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\WSUniversalLib\WSUniversalLib\WSUniversalLib.csproj">
+      <Project>{16150f3b-f192-53fc-39d8-58833acf71b1}</Project>
+      <Name>WSUniversalLib</Name>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
