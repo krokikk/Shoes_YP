@@ -1,0 +1,27 @@
+﻿<Page x:Class="Shoes_YP.Pages.LoginPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Авторизация">
+
+    <Grid Background="{StaticResource MainBrush}">
+        <Border Width="400" Padding="25" Background="{StaticResource AdditionalBrush}" CornerRadius="10" HorizontalAlignment="Center" VerticalAlignment="Center">
+
+            <StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,25">
+                    <Image Source="/Resources/icon.ico" Width="40" Height="40" Stretch="Uniform" VerticalAlignment="Center" Margin="0,0,12,0"/>
+                    <TextBlock Text="ООО «Обувь»" FontSize="28" FontWeight="Bold" VerticalAlignment="Center"/>
+                </StackPanel>
+
+                <TextBlock Text="Логин" Margin="0,0,0,5"/>
+                <TextBox x:Name="LoginTextBox" Height="38" Margin="0,0,0,15"/>
+
+                <TextBlock Text="Пароль" Margin="0,0,0,5"/>
+                <PasswordBox x:Name="PasswordBox" Height="38" Margin="0,0,0,20"/>
+
+                <Button Content="Войти" Height="42" Click="LoginButton_Click" Margin="0,0,0,10"/>
+
+                <Button Content="Войти как гость" Height="42" Click="GuestButton_Click" Background="{StaticResource MainBrush}"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>
